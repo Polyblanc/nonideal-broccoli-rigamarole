@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Your own MIDI files (copyrighted songs shouldn't go on GitHub)
+*.mid
+*.midi
