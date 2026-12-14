@@ -1,0 +1,9 @@
+{
+  "name": "INMP441",
+  "author": "toolbox",
+  "pins": ["SCK", "WS", "LR", "SD", "VDD", "GND", "", ""],
+  "controls": [
+    { "id": "spl",  "label": "Sound level (dB SPL)", "type": "range", "min": 30, "max": 120, "step": 1 },
+    { "id": "freq", "label": "Tone (Hz)",            "type": "range", "min": 50, "max": 8000, "step": 10 }
+  ]
+}

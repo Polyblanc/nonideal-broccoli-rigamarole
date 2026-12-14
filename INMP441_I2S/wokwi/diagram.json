@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "toolbox",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "chip-inmp441", "id": "mic", "top": 20, "left": 220, "attrs": { "spl": "94", "freq": "1000" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "mic:SCK", "esp:14", "green", [] ],
+    [ "mic:WS", "esp:15", "blue", [] ],
+    [ "mic:SD", "esp:32", "orange", [] ],
+    [ "mic:LR", "esp:GND.1", "black", [] ],
+    [ "mic:GND", "esp:GND.2", "black", [] ],
+    [ "mic:VDD", "esp:3V3", "red", [] ]
+  ]
+}

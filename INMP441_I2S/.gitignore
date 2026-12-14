@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.vcd
+received.wav
+c/sim
+verilog/sim
